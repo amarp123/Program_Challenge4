@@ -8,3 +8,6 @@ def add_numbers(a, b):
 if __name__ == "__main__":
     welcome()
     print(add_numbers(2, 3))
+
+def send_notification(message):
+    return f"Notification: {message}"
