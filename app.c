@@ -9,8 +9,21 @@ void greetUser() {
     printf("Hello, %s!\n", name);
 }
 
+
 int main() {
+    int choice;
     printf("Welcome to DevOps C App\n");
-    greetUser();
+
+    printf("1. Greet User\n");
+    printf("2. Exit\n");
+    printf("Enter choice: ");
+    scanf("%d", &choice);
+
+    if(choice == 1) {
+        greetUser();
+    } else {
+        printf("Goodbye!\n");
+    }
+
     return 0;
 }
